@@ -44,4 +44,3 @@ public class Project {
 	@JoinColumn(name = "contractor_id")
 	private User contractor;
 }
-//fs

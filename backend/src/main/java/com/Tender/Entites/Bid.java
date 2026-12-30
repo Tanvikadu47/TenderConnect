@@ -45,4 +45,3 @@ public class Bid {
 	@JoinColumn(name = "contractor_id")
 	private User contractor;
 }
-//tanvi
